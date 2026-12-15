@@ -1,0 +1,14 @@
+*
+!*/
+!.gitignore
+!README.md
+!LICENSE
+!linux_port/README.md
+!docs/**
+!linux_port/tools/**
+.venv/
+obj/
+bin/
+__pycache__/
+*.dll
+*.so
