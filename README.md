@@ -2,6 +2,9 @@
 
 **Temple Run: Oz running natively on Linux**: no emulator, no Android container.
 
+<img width="720" height="405" alt="gameplay" src="https://github.com/user-attachments/assets/c8ac6194-927e-4a2f-8e06-7463f991bcb1" />
+
+
 The Android game (*Temple Run: Oz* v1.7.0, Unity 5.3.5f1 / Mono) is rehosted on Unity's own 5.3.5f1 **Linux**
 player. Its data is converted at build time (platform headers, GLES2 → GLCore shader tags, class libraries) and
 its C# assemblies are patched (Android/JNI calls contained, offline networking, persistent saves, keyboard controls).
